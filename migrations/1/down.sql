@@ -1,0 +1,27 @@
+
+DROP INDEX idx_bookmarks_listing_id;
+DROP INDEX idx_bookmarks_profile_id;
+DROP TABLE bookmarks;
+DROP INDEX idx_community_members_profile_id;
+DROP INDEX idx_community_members_community_id;
+DROP TABLE community_members;
+DROP TABLE communities;
+DROP INDEX idx_applications_profile_id;
+DROP INDEX idx_applications_listing_id;
+DROP TABLE applications;
+DROP INDEX idx_listings_is_active;
+DROP INDEX idx_listings_listing_type;
+DROP INDEX idx_listings_company_id;
+DROP TABLE listings;
+DROP INDEX idx_companies_user_id;
+DROP TABLE companies;
+DROP INDEX idx_project_images_project_id;
+DROP TABLE project_images;
+DROP INDEX idx_projects_profile_id;
+DROP TABLE projects;
+DROP INDEX idx_skills_profile_id;
+DROP TABLE skills;
+DROP INDEX idx_profiles_role;
+DROP INDEX idx_profiles_username;
+DROP INDEX idx_profiles_user_id;
+DROP TABLE profiles;
